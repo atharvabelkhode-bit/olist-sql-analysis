@@ -189,5 +189,7 @@ Among credit card payments, spending rises with installments:
 ## Author
 
 Atharva Belkhode
+
 LinkedIn: https://www.linkedin.com/in/atharva-belkhode-016b19419
+
 GitHub: https://github.com/atharvabelkhode-bit
